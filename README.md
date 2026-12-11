@@ -1,6 +1,7 @@
 🏥 Disease Prediction from Medical Data
 
 CodeAlpha Machine Learning Internship – Task 2
+LIVE APP: https://breast-cancer-intelligence.streamlit.app/
 
 📌 Project Overview
 
