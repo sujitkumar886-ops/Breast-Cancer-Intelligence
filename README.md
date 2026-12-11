@@ -1,6 +1,6 @@
 🏥 Disease Prediction from Medical Data
 
-CodeAlpha Machine Learning Internship – Task 4
+CodeAlpha Machine Learning Internship – Task 2
 
 📌 Project Overview
 
@@ -96,7 +96,7 @@ This project is developed for educational purposes only. It is not intended to r
 Sujit Kumar
 Machine Learning Intern – CodeAlpha
 
-Task: Disease Prediction from Medical Data (Task 4)
+Task: Disease Prediction from Medical Data (Task 2)
 
 ---
 
